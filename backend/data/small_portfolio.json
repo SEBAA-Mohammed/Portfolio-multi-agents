@@ -1,0 +1,26 @@
+[
+  {
+    "symbol": "AAPL",
+    "sector": "Technology",
+    "quantity": 45,
+    "purchase_price": 96.7,
+    "total_invested": 4351.5,
+    "purchase_date": "2023-01-31"
+  },
+  {
+    "symbol": "JNJ",
+    "sector": "Healthcare",
+    "quantity": 42,
+    "purchase_price": 156.1,
+    "total_invested": 6556.2,
+    "purchase_date": "2020-05-02"
+  },
+  {
+    "symbol": "JPM",
+    "sector": "Finance",
+    "quantity": 43,
+    "purchase_price": 98.85,
+    "total_invested": 4250.55,
+    "purchase_date": "2022-03-25"
+  }
+]

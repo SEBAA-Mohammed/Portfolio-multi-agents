@@ -1,0 +1,82 @@
+[
+  {
+    "symbol": "AAPL",
+    "sector": "Technology",
+    "quantity": 45,
+    "purchase_price": 96.7,
+    "total_invested": 4351.5,
+    "purchase_date": "2023-01-31"
+  },
+  {
+    "symbol": "MSFT",
+    "sector": "Technology",
+    "quantity": 20,
+    "purchase_price": 222.5,
+    "total_invested": 4450.0,
+    "purchase_date": "2021-02-23"
+  },
+  {
+    "symbol": "NVDA",
+    "sector": "Technology",
+    "quantity": 48,
+    "purchase_price": 111.29,
+    "total_invested": 5341.92,
+    "purchase_date": "2020-12-22"
+  },
+  {
+    "symbol": "JNJ",
+    "sector": "Healthcare",
+    "quantity": 42,
+    "purchase_price": 156.1,
+    "total_invested": 6556.2,
+    "purchase_date": "2020-05-02"
+  },
+  {
+    "symbol": "UNH",
+    "sector": "Healthcare",
+    "quantity": 10,
+    "purchase_price": 342.15,
+    "total_invested": 3421.5,
+    "purchase_date": "2025-08-31"
+  },
+  {
+    "symbol": "JPM",
+    "sector": "Finance",
+    "quantity": 43,
+    "purchase_price": 98.85,
+    "total_invested": 4250.55,
+    "purchase_date": "2022-03-25"
+  },
+  {
+    "symbol": "GS",
+    "sector": "Finance",
+    "quantity": 50,
+    "purchase_price": 426.96,
+    "total_invested": 21348.0,
+    "purchase_date": "2024-09-14"
+  },
+  {
+    "symbol": "XOM",
+    "sector": "Energy",
+    "quantity": 19,
+    "purchase_price": 75.43,
+    "total_invested": 1433.17,
+    "purchase_date": "2023-02-13"
+  },
+  {
+    "symbol": "COST",
+    "sector": "Consumer",
+    "quantity": 5,
+    "purchase_price": 790.81,
+    "total_invested": 3954.05,
+    "purchase_date": "2021-10-15"
+  },
+  {
+    "symbol": "NEE",
+    "sector": "Utilities",
+    "quantity": 49,
+    "purchase_price": 69.02,
+    "total_invested": 3381.98,
+    "purchase_date": "2023-02-12"
+  }
+]

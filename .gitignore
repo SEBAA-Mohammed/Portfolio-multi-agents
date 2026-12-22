@@ -3,3 +3,7 @@ __pycache__/
 .venv/
 venv/
 .env
+.pytest_cache/
+backend/data/uploads/*.json
+backend/reports/*.md
+backend/.idea/workspace.xml
